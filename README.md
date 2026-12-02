@@ -1,5 +1,8 @@
 # Clover Cloud Runtime
 
+[![MIT license](https://img.shields.io/github/license/eteriall/clover_cloud_runtime)](LICENSE)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)](https://github.com/eteriall/clover_cloud_runtime/actions/workflows/build.yaml)
+
 ### Software service for drone programming.
 ## http://alpha.coex-cloud.ru
 
